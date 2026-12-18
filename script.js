@@ -6,7 +6,7 @@ const msg=document.querySelector("#msg");
 
 const userScorePara=document.querySelector("#user-score");
 const compScorePara=document.querySelector("#comp-score");
-
+let resetBtn=document.querySelector("#reset-btn");
 const genCompChoice=()=>{
     const options=["rock","paper","scissors"];
     const randIdx=Math.floor(Math.random()*3);
@@ -72,3 +72,16 @@ choices.forEach((choice)=>{
         playGame(userChoice);
     });
 });
+
+const resetGame = () => {
+    userScore = 0;
+    compScore = 0;
+
+    userScorePara.innerText = 0;
+    compScorePara.innerText = 0;
+
+    msg.innerText = "Play your move";
+    msg.style.backgroundColor = "#081b31";
+};
+
+resetBtn.addEventListener("click", resetGame);

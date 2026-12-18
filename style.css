@@ -64,3 +64,13 @@ img{
     padding: 1rem;
     border-radius: 1rem;
 }
+
+#reset-btn{
+    padding: 1rem;
+    font-size: 1.25rem;
+    color: #fff;
+    border-radius: 1rem;
+    border: none;
+    background-color: #191913;
+
+}
